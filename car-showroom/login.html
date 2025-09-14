@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ورود / ثبت‌نام • Showroom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-home">
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand"><span class="logo"></span> <span>Showroom</span></div>
+      <nav class="nav-links">
+        <a href="index.html">خانه</a>
+        <a href="sport.html">اسپرت</a>
+        <a href="classic.html">کلاسیک</a>
+        <a href="luxury.html">لوکس</a>
+        <a href="racing.html">ریسینگ</a>
+      </nav>
+      <div class="user-slot" data-user-slot></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>ورود</h2>
+      <form id="login-form">
+        <input name="username" placeholder="نام کاربری" required>
+        <input name="password" type="password" placeholder="رمز عبور" required>
+        <button class="btn" type="submit">ورود</button>
+      </form>
+    </section>
+
+    <section class="section">
+      <h2>ثبت‌نام</h2>
+      <form id="register-form">
+        <input name="name" placeholder="نام و نام‌خانوادگی (اختیاری)">
+        <input name="username" placeholder="نام کاربری" required>
+        <input name="password" type="password" placeholder="رمز عبور" required>
+        <button class="btn" type="submit">ثبت‌نام</button>
+      </form>
+      <p id="msg" class="lead" style="margin-top:8px;"></p>
+    </section>
+  </main>
+
+  <footer><div class="container">© <span id="year"></span> Showroom — نمونه‌کار</div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script src="script.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>
